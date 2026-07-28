@@ -38,6 +38,11 @@
     { title: 'Документи', url: 'dokumenti.html', keywords: 'pdf постапка ценовник закон' },
     { title: 'Партнери', url: 'partneri.html', keywords: 'производители договорени' },
     { title: 'Ценовник 2026', url: SITE.priceList, keywords: 'ценовник 2026 цена колектив' },
+    {
+      title: 'Начин и постапка за избор на правно или физичко лице за собирање, транспорт, складирање и/или преработка на отпадна гума – 2026 година',
+      url: 'assets/docs/POSTAPKA-MATRA-2026.pdf',
+      keywords: 'постапка matra 2026 гума рециклирање',
+    },
   ];
 
   const PARTNERS = [
@@ -47,6 +52,12 @@
   ];
 
   const DOCUMENTS = [
+    {
+      file: 'assets/docs/POSTAPKA-MATRA-2026.pdf',
+      title:
+        'Начин и постапка за избор на правно или физичко лице за собирање, транспорт, складирање и/или преработка на отпадна гума – 2026 година',
+      type: 'PDF',
+    },
     {
       file: 'assets/docs/POSTAPKA-MATRA-2025.pdf',
       title:
