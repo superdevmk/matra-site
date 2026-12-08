@@ -521,6 +521,18 @@
     toggleBtn();
   }
 
+  async function initHeroCenovnik() {
+    const box = document.querySelector('.hero-price-box');
+    if (!box || !window.SiteDocuments?.resolveHeroCenovnik) return;
+
+    const row = await window.SiteDocuments.resolveHeroCenovnik();
+    if (!row?.file_url) return;
+
+    box.href = row.file_url;
+    const label = box.querySelector('.price-text-label');
+    if (label) label.innerHTML = 'Ценовник за<br>2027 година';
+  }
+
   document.addEventListener('DOMContentLoaded', () => {
     injectHeader();
     injectFooter();
@@ -533,6 +545,7 @@
     initSlider();
     initFadeUp();
     initContactForm();
+    void initHeroCenovnik();
     void renderDocuments();
     renderPartners();
     initBackToTop();
